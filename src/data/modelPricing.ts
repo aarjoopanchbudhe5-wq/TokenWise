@@ -23,9 +23,9 @@ export const MODEL_PRICING_CATALOG: Record<
       promptCaching: {
         availability: 'verified',
         cacheReadPer1MTokensUsd: '0.40',
-        cacheWritePer1MTokensUsd: '0',
+        cacheWritePer1MTokensUsd: '10.00',
         cacheStoragePer1MTokensPerHourUsd: '0',
-        notes: 'Automatic prompt caching at 5% of standard input ($0.40/1M); no separate write or storage fee on standard caching.',
+        notes: '30-minute prompt cache write rate is used; 12-hour cache write pricing is not modeled.',
       },
       batch: {
         availability: 'verified',
@@ -48,9 +48,9 @@ export const MODEL_PRICING_CATALOG: Record<
       promptCaching: {
         availability: 'verified',
         cacheReadPer1MTokensUsd: '0.10',
-        cacheWritePer1MTokensUsd: '0',
+        cacheWritePer1MTokensUsd: '2.50',
         cacheStoragePer1MTokensPerHourUsd: '0',
-        notes: 'Automatic prompt caching ($0.10/1M); no separate write or storage fee.',
+        notes: '30-minute prompt cache write rate is used; 12-hour cache write pricing is not modeled.',
       },
       batch: {
         availability: 'verified',
@@ -73,9 +73,9 @@ export const MODEL_PRICING_CATALOG: Record<
       promptCaching: {
         availability: 'verified',
         cacheReadPer1MTokensUsd: '0.05',
-        cacheWritePer1MTokensUsd: '0',
+        cacheWritePer1MTokensUsd: '1.25',
         cacheStoragePer1MTokensPerHourUsd: '0',
-        notes: 'Automatic prompt caching ($0.05/1M); no separate write or storage fee.',
+        notes: '30-minute prompt cache write rate is used; 12-hour cache write pricing is not modeled.',
       },
       batch: {
         availability: 'verified',
@@ -98,9 +98,9 @@ export const MODEL_PRICING_CATALOG: Record<
       promptCaching: {
         availability: 'verified',
         cacheReadPer1MTokensUsd: '0.01',
-        cacheWritePer1MTokensUsd: '0',
+        cacheWritePer1MTokensUsd: '0.125',
         cacheStoragePer1MTokensPerHourUsd: '0',
-        notes: 'Automatic prompt caching ($0.01/1M); no separate write or storage fee.',
+        notes: '30-minute prompt cache write rate is used; 12-hour cache write pricing is not modeled.',
       },
       batch: {
         availability: 'verified',
@@ -485,7 +485,7 @@ export const MODEL_PRICING_CATALOG: Record<
         cacheReadPer1MTokensUsd: null,
         cacheWritePer1MTokensUsd: null,
         cacheStoragePer1MTokensPerHourUsd: null,
-        notes: 'Official Mistral pricing table marks cached input unavailable (—) for Mistral Small 4.',
+        notes: 'Official Mistral pricing table marks cached input unavailable (â€”) for Mistral Small 4.',
       },
       batch: {
         availability: 'verified',
@@ -574,7 +574,7 @@ export const MODEL_PRICING_CATALOG: Record<
       },
       verifiedAt: '2026-12-15',
       sourceUrl: 'https://api-docs.deepseek.com/quick_start/pricing',
-      notes: 'Conservative Peak rate card used (01:00–04:00 & 06:00–10:00 UTC Mon–Fri).',
+      notes: 'Conservative Peak rate card used (01:00â€“04:00 & 06:00â€“10:00 UTC Monâ€“Fri).',
     },
     'deepseek-flash': {
       provider: 'DeepSeek',

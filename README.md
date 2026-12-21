@@ -1,19 +1,25 @@
+
 # TokenWise | LLM Cost Optimizer
 
-TokenWise helps teams estimate monthly LLM spending and explore cost-saving opportunities across AI workloads.
+TokenWise is an LLM cost optimization tool that helps estimate AI workload costs and explore ways to reduce API expenses.
 
-**Live Demo:** https://token-wise-sage.vercel.app
+## Live Demo
 
-**GitHub:** https://github.com/aarjoopanchbudhe5-wq/TokenWise
+https://token-wise-sage.vercel.app
+
+## GitHub Repository
+
+https://github.com/aarjoopanchbudhe5-wq/TokenWise
 
 ## Features
 
-- Add and manage multiple LLM workloads.
-- Estimate monthly AI API costs.
-- Compare current and optimized spending.
-- Explore model routing and caching opportunities.
-- Save calculator inputs using browser storage.
-- View cost breakdowns for individual workloads.
+- Calculate estimated LLM API costs.
+- Add and compare multiple workloads.
+- Estimate savings from prompt caching and batch processing.
+- View current and optimized cost estimates.
+- Save calculator data in browser local storage.
+- Responsive user interface.
+- Automated tests for pricing and cost calculations.
 
 ## Tech Stack
 
@@ -22,90 +28,76 @@ TokenWise helps teams estimate monthly LLM spending and explore cost-saving oppo
 - Vite
 - CSS
 - Node.js
+- Vitest
 
 ## Getting Started
 
-Clone the repository:
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/aarjoopanchbudhe5-wq/TokenWise.git
+```
+
+### 2. Open the project folder
+
+```bash
 cd TokenWise
 ```
 
-Install dependencies:
+### 3. Install dependencies
 
 ```bash
 npm install
 ```
 
-Start the development server:
+### 4. Start the development server
 
 ```bash
 npm run dev
 ```
 
-## Build and Quality Checks
+Open the local URL shown in your terminal.
 
-Run the production build:
+## Available Scripts
 
 ```bash
+npm run dev
 npm run build
-```
-
-Run automated tests:
-
-```bash
-npm run test
-```
-
-Run lint checks:
-
-```bash
 npm run lint
+npm run test
 ```
 
 ## Testing
 
-The project includes **22 automated tests** covering:
+The project includes automated tests for:
 
-- Cost calculation logic.
-- Model pricing data.
-- LLM output schema validation.
+- LLM output schema validation
+- Cost calculation logic
+- Model pricing data
 
-The latest test run completed successfully with all 22 tests passing.
+The test suite was run successfully with **22 passing tests**.
 
-## Environment Variables
+## Environment Configuration
 
-AI-powered workload intake requires server-side LLM configuration.
+The manual calculator works independently.
 
-API keys must be stored securely on the server and must never be exposed in frontend code or committed to GitHub.
+AI-powered workload intake requires server-side LLM configuration. API keys should always be stored securely on the server and must not be exposed in frontend code.
 
-The manual workload calculator is available independently of the AI intake configuration.
+## Screenshots and Demo
 
-## Screenshots
+Screenshots and demonstration video are not included in this version.
 
-### Homepage
+## Trade-offs and Limitations
 
-![TokenWise Homepage](public/screenshots/homepage.png)
-
-### Workload Calculator
-
-![Workload Calculator](public/screenshots/calculator.png)
-
-### Cost Optimization Results
-
-![Cost Optimization Results](public/screenshots/results.png)
-
-## Trade-offs
-
-1. React and Vite provide a lightweight frontend setup.
-2. Deterministic calculations keep cost estimates consistent.
-3. AI intake requires server-side LLM configuration.
-4. Browser storage preserves calculator inputs.
-5. Cost estimates depend on accurate and updated model pricing data.
+- Cost estimates depend on the pricing data configured in the application.
+- Actual API costs may vary based on provider pricing and usage.
+- AI-powered workload intake requires server-side configuration.
+- The calculator provides estimates and does not directly control API usage.
 
 ## Deployment
 
-**Live Application:** https://token-wise-sage.vercel.app
+The application is deployed on Vercel.
 
-**Source Code:** https://github.com/aarjoopanchbudhe5-wq/TokenWise
+Live Application: https://token-wise-sage.vercel.app
+
+GitHub: https://github.com/aarjoopanchbudhe5-wq/TokenWise

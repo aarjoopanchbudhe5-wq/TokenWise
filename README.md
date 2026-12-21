@@ -8,11 +8,12 @@ TokenWise helps teams estimate monthly LLM spending and explore cost-saving oppo
 
 ## Features
 
-- Add multiple LLM workloads.
-- Estimate monthly AI costs.
+- Add and manage multiple LLM workloads.
+- Estimate monthly AI API costs.
 - Compare current and optimized spending.
-- Explore cost-saving opportunities.
-- Save calculator inputs after refreshing the page.
+- Explore model routing and caching opportunities.
+- Save calculator inputs using browser storage.
+- View cost breakdowns for individual workloads.
 
 ## Tech Stack
 
@@ -24,40 +25,87 @@ TokenWise helps teams estimate monthly LLM spending and explore cost-saving oppo
 
 ## Getting Started
 
+Clone the repository:
+
 ```bash
 git clone https://github.com/aarjoopanchbudhe5-wq/TokenWise.git
 cd TokenWise
+```
+
+Install dependencies:
+
+```bash
 npm install
+```
+
+Start the development server:
+
+```bash
 npm run dev
 ```
 
-## Build and Tests
+## Build and Quality Checks
+
+Run the production build:
 
 ```bash
 npm run build
+```
+
+Run automated tests:
+
+```bash
 npm run test
 ```
 
-## Environment Variables
+Run lint checks:
 
-AI intake requires server-side LLM configuration. Never expose API keys in frontend code or commit secrets to GitHub.
+```bash
+npm run lint
+```
 
 ## Testing
 
-The project has 21 automated tests covering cost calculations, model pricing data, and LLM output schema validation.
+The project includes **22 automated tests** covering:
 
-## Screenshots and Demo
+- Cost calculation logic.
+- Model pricing data.
+- LLM output schema validation.
 
-Add at least three application screenshots and a demo video link before final submission.
+The latest test run completed successfully with all 22 tests passing.
+
+## Environment Variables
+
+AI-powered workload intake requires server-side LLM configuration.
+
+API keys must be stored securely on the server and must never be exposed in frontend code or committed to GitHub.
+
+The manual workload calculator is available independently of the AI intake configuration.
+
+## Screenshots
+
+### Homepage
+
+![TokenWise Homepage](public/screenshots/homepage.png)
+
+### Workload Calculator
+
+![Workload Calculator](public/screenshots/calculator.png)
+
+### Cost Optimization Results
+
+![Cost Optimization Results](public/screenshots/results.png)
 
 ## Trade-offs
 
 1. React and Vite provide a lightweight frontend setup.
 2. Deterministic calculations keep cost estimates consistent.
-3. AI intake requires server-side API configuration.
+3. AI intake requires server-side LLM configuration.
 4. Browser storage preserves calculator inputs.
-5. Estimates depend on accurate and updated pricing data.
+5. Cost estimates depend on accurate and updated model pricing data.
 
 ## Deployment
 
-https://token-wise-sage.vercel.app
+**Live Application:** https://token-wise-sage.vercel.app
+
+**Source Code:** https://github.com/aarjoopanchbudhe5-wq/TokenWise
